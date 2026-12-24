@@ -3,10 +3,18 @@
 
 <head>
   <meta charset="UTF-8">
+  <script>
+    if (location.protocol === "http:" && location.hostname === "scraping-tutorial.codinglu.tw") {
+      location.replace("https://scraping-tutorial.codinglu.tw" + location.pathname + location.search + location.hash);
+    }
+  </script>
+  <link rel="canonical" href="https://scraping-tutorial.codinglu.tw/">
+  <script defer src="https://codinglu.tw/member-client.js?v=2"></script>
+  <script defer src="https://codinglu.tw/codinglu-stats.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Python 爬蟲教學指引</title>
   <meta name="description" content="從基礎到進階的 Python 網頁爬蟲教學，涵蓋 BeautifulSoup4、Playwright、Crawl4AI">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 
   <!-- CodeMirror for Syntax Highlighting -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/codemirror.min.css">
@@ -32,6 +40,7 @@
       <li><a href="#ch3">Playwright</a></li>
       <li><a href="#ch4">Crawl4AI</a></li>
     </ul>
+    <a class="codinglu-account" data-codinglu-member href="https://codinglu.tw/account" target="_blank" rel="noopener noreferrer">登入 CodingLu</a>
   </nav>
 
   <!-- Hero -->
@@ -120,7 +129,7 @@
             </div>
             <div class="editor-preview">
               <span class="editor-preview-label">預覽</span>
-              <iframe id="editor-preview-frame" sandbox="allow-scripts allow-same-origin"></iframe>
+              <iframe id="editor-preview-frame" title="教學範例預覽" sandbox="allow-scripts"></iframe>
             </div>
           </div>
           <div class="editor-action-bar">
@@ -869,7 +878,7 @@ asyncio.run(main())</code></pre>
     </p>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 
 </html>

@@ -131,10 +131,8 @@ function initEditor() {
   }
 
   function runCode() {
-    const doc = iframe.contentDocument || iframe.contentWindow.document;
-    doc.open();
-    doc.write(editor.getValue());
-    doc.close();
+    // Keep editable examples isolated from the lesson and its account panel.
+    iframe.srcdoc = editor.getValue();
   }
 
   btnStatic.addEventListener('click', () => loadExample('static'));

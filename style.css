@@ -147,6 +147,32 @@ body {
   background: var(--grey-100);
 }
 
+.codinglu-account {
+  max-width: 156px;
+  margin-left: 12px;
+  padding: 7px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--blue-700);
+  background: var(--blue-50);
+  border-radius: 20px;
+  text-decoration: none;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.codinglu-account:hover { background: var(--blue-100); }
+.codinglu-account:focus-visible { outline: 2px solid var(--blue-600); }
+.codinglu-dialog { margin: auto; }
+.codinglu-dialog::backdrop { background: rgb(0 20 51 / 38%); }
+
+@media (max-width: 480px) {
+  .navbar { padding: 0 10px; }
+  .navbar-brand { gap: 4px; font-size: 16px; white-space: nowrap; }
+  .navbar-brand .icon { font-size: 22px; }
+  .codinglu-account { max-width: 42vw; margin-left: 6px; padding: 7px 10px; font-size: 13px; }
+}
+
 /* ===== Hero Section ===== */
 .hero {
   margin-top: 64px;
@@ -814,15 +840,7 @@ body {
 }
 
 /* ===== Responsive ===== */
-@media (max-width: 768px) {
-  .hero h1 {
-    font-size: 28px;
-  }
-
-  .hero p {
-    font-size: 15px;
-  }
-
+@media (max-width: 900px) {
   .nav-links {
     display: none;
     position: absolute;
@@ -842,6 +860,16 @@ body {
 
   .hamburger {
     display: block;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero p {
+    font-size: 15px;
   }
 
   .editor-body {
