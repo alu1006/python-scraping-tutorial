@@ -8,12 +8,36 @@
       location.replace("https://scraping-tutorial.codinglu.tw" + location.pathname + location.search + location.hash);
     }
   </script>
-  <link rel="canonical" href="https://scraping-tutorial.codinglu.tw/">
   <script defer src="https://codinglu.tw/member-client.js?v=ga1"></script>
   <script defer src="https://codinglu.tw/codinglu-stats.js?v=ga1"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Python 爬蟲教學指引</title>
-  <meta name="description" content="從基礎到進階的 Python 網頁爬蟲教學，涵蓋 BeautifulSoup4、Playwright、Crawl4AI">
+  <title>Python 網頁爬蟲教學｜BeautifulSoup、Playwright 與 Crawl4AI｜CodingLu</title>
+  <meta name="description" content="從網頁原始碼判斷資料是靜態或動態載入，再用 Python 練習 BeautifulSoup4、Playwright 與 Crawl4AI。附互動編輯器、程式碼和商品價格擷取練習。">
+  <link rel="canonical" href="https://scraping-tutorial.codinglu.tw/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CodingLu">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="Python 網頁爬蟲教學｜BeautifulSoup、Playwright 與 Crawl4AI">
+  <meta property="og:description" content="從網頁原始碼判斷資料是靜態或動態載入，再用 Python 練習 BeautifulSoup4、Playwright 與 Crawl4AI。附互動編輯器、程式碼和商品價格擷取練習。">
+  <meta property="og:url" content="https://scraping-tutorial.codinglu.tw/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    "name": "Python 網頁爬蟲教學指引",
+    "url": "https://scraping-tutorial.codinglu.tw/",
+    "inLanguage": "zh-Hant-TW",
+    "description": "從網頁原始碼判斷資料是靜態或動態載入，再用 Python 練習 BeautifulSoup4、Playwright 與 Crawl4AI。附互動編輯器、程式碼和商品價格擷取練習。",
+    "learningResourceType": "程式設計教學",
+    "teaches": "判讀網頁載入方式，選用 Python 套件擷取資料",
+    "isAccessibleForFree": true,
+    "publisher": {
+      "@type": "Organization",
+      "name": "CodingLu",
+      "url": "https://codinglu.tw/"
+    }
+  }
+  </script>
   <link rel="stylesheet" href="style.css?v=2">
 
   <!-- CodeMirror for Syntax Highlighting -->
@@ -702,8 +726,7 @@ asyncio.run(main())</code></pre>
       <div class="card fade-in">
         <span class="card-label practice">🎯 練習題</span>
         <h3>用 AI 解析商品價格資訊</h3>
-        <p>目標：了解大型電商網站（如 Momo）結構龐大容易導致 AI 解析超時或觸發 Rate Limit 的限制，並學習改用簡易的教學模板（<code>demo.html</code>）配合 Live Server
-          進行高速且不受阻礙的本機測試。</p>
+        <p>先打開<a href="demo.html">商品名稱與價格擷取練習頁</a>，用開發者工具找到每一筆商品。將頁面另存成 <code>demo.html</code>，用 Live Server 在本機開啟，再試試看下方兩種方法。每次都用同一份資料，方便比對結果。</p>
 
         <div class="exercise-goal">
           <span class="icon">🎯</span>
@@ -870,6 +893,7 @@ asyncio.run(main())</code></pre>
 
   <!-- Footer -->
   <footer class="footer">
+    <p><a href="https://codinglu.tw/resources">探索 CodingLu 互動教材與工具</a></p>
     <p>🕷️ Python 爬蟲教學指引 — 祝你爬蟲愉快！</p>
     <p style="margin-top:8px; font-size:13px">
       使用工具：<a href="https://www.crummy.com/software/BeautifulSoup/" target="_blank">BeautifulSoup4</a> ·
